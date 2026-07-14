@@ -1,16 +1,47 @@
-# React + Vite
+# React Props Card Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React project built to practice reusable components using props.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Reusable Card Component
+- Dynamic data using Props
+- Clean and responsive UI
+- Built with React + Vite
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- CSS
+- Vite
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+src/
+ ├── components/
+ │    └── card.jsx
+ ├── App.jsx
+ ├── App.css
+ ├── index.css
+ └── main.jsx
+```
+
+## ▶️ Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+## 📚 What I Learned
+
+- Creating reusable React components
+- Passing data using Props
+- Component-based architecture
+- Organizing React projects
+
+## 👨‍💻 Author
+
+**Ghulam Fareed Ali**
